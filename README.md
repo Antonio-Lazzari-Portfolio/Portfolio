@@ -12,6 +12,10 @@ As a Project Cost Controller on an international refinery project in Kuwait, I p
 Having lived and worked in Italy, Sweden, Kuwait and Germany, I am used to working in international teams.
 I am currently looking for a position in **finance, controlling or finance consulting**.
 
+## 📄 CV
+
+Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf) · [Word](cv/CV_Antonio_Lazzari_EN.docx)
+
 ## Work experience
 
 | Period | Position | Company |
@@ -73,6 +77,7 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 
 ```
 ├── README.md                    ← this page (profile & overview)
+├── cv/                          ← current CV (PDF & Word)
 ├── projects/
 │   ├── README.md                ← overview of all projects
 │   ├── _template/README.md      ← template for new projects
