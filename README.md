@@ -12,7 +12,7 @@ As a Project Cost Controller on an international refinery project in Kuwait, I p
 Having lived and worked in Italy, Sweden, Kuwait and Germany, I am used to working in international teams.
 I am currently looking for a position in **finance, controlling or finance consulting**.
 
-## 📄 CV
+## CV
 
 Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf)
 
@@ -47,7 +47,7 @@ Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf)
 | Languages (spoken) | Italian (native), English (fluent, IELTS Academic 8.0), German (C1) |
 | Soft skills | Team-oriented, open to change, value constructive feedback |
 
-## 📂 Projects
+## Projects
 
 | Project | Summary | Technologies |
 |---|---|---|
@@ -57,7 +57,7 @@ Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf)
 | [DCF Valuation of Heidelberg Materials AG](projects/dcf-heidelberg-materials/) | Company valuation using DCF (WACC & APV) incl. financial due diligence, forecast and peer-group beta | Excel, CAPM, Svensson yield curve, WACC, APV |
 | [Power BI Dashboard Heidelberg Materials](projects/project-4/) | Interactive financial report FY2021-2025 with P&L bridge, balance sheet, investments and sensitivity analysis | Power BI, DAX, data modelling |
 
-➡️ All details in the [`projects/`](projects/) folder
+ All details in the [`projects/`](projects/) folder
 
 ## Interview preparation
 
@@ -73,7 +73,7 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 
 ---
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 ├── README.md                    ← this page (profile & overview)
