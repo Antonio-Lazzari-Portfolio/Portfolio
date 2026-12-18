@@ -14,7 +14,7 @@ I am currently looking for a position in **finance, controlling or finance consu
 
 ## 📄 CV
 
-Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf) · [Word](cv/CV_Antonio_Lazzari_EN.docx)
+Download my current CV: [PDF](cv/CV_Antonio_Lazzari_EN.pdf)
 
 ## Work experience
 
@@ -77,7 +77,7 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 
 ```
 ├── README.md                    ← this page (profile & overview)
-├── cv/                          ← current CV (PDF & Word)
+├── cv/                          ← current CV (PDF)
 ├── projects/
 │   ├── README.md                ← overview of all projects
 │   ├── _template/README.md      ← template for new projects
