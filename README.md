@@ -47,11 +47,11 @@ I am currently looking for a position in **finance, controlling or finance consu
 
 | Project | Summary | Technologies |
 |---|---|---|
-| [Italian Immigration & US Counties](projects/project-1/) | Seminar paper: economic effects of Italian immigration on US counties, 2009-2019 (grade 1.0) | R, shift-share IV, panel regression, ACS/Census |
-| [Personnel Cost & Profitability Analysis (Kuwait)](projects/project-2/) | Excel model: full cost per position vs. client payment, profit, ROI and break-even | Excel, cost accounting, ROI, break-even |
-| [Data-Driven Denim: Text Analysis of 10-K Filings](projects/project-3/) | Group project: tone and uncertainty in 10-K filings (Levi Strauss, Columbia, Oxford) vs. Zalando, early-warning signals and memo to the CFO | Python, pandas, SEC EDGAR/XBRL, Loughran-McDonald |
+| [Italian Immigration & US Counties](projects/Italian-immigration-analysis/) | Seminar paper: economic effects of Italian immigration on US counties, 2009-2019 (grade 1.0) | R, shift-share IV, panel regression, ACS/Census |
+| [Personnel Cost & Profitability Analysis (Kuwait)](projects/Cost-analysis-Kuwait/) | Excel model: full cost per position vs. client payment, profit, ROI and break-even | Excel, cost accounting, ROI, break-even |
+| [Sales Forecast with Python: Levi Strauss & Co.](projects/Sales-Forecast-using-phyton/) | Group project: regression forecast of monthly gross sales (R² 0.96, MAPE 4.1%), out-of-sample test, forecast 2022 and recommendations to the CFO | Python, pandas, NumPy, OLS regression, MAPE |
 | [DCF Valuation of Heidelberg Materials AG](projects/dcf-heidelberg-materials/) | Company valuation using DCF (WACC & APV) incl. financial due diligence, forecast and peer-group beta | Excel, CAPM, Svensson yield curve, WACC, APV |
-| [Power BI Dashboard Heidelberg Materials](projects/project-4/) | Interactive financial report FY2021-2025 with P&L bridge, balance sheet, investments and sensitivity analysis | Power BI, DAX, data modelling |
+| [Power BI Dashboard Heidelberg Materials](projects/PowerBI-dashboard-Heidelberg-Materials/) | Interactive financial report FY2021-2025 with P&L bridge, balance sheet, investments and sensitivity analysis | Power BI, DAX, data modelling |
 
  All details in the [`projects/`](projects/) folder
 
@@ -75,12 +75,11 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 ├── README.md                    ← this page (profile & overview)
 ├── projects/
 │   ├── README.md                ← overview of all projects
-│   ├── _template/README.md      ← template for new projects
-│   ├── project-1/               ← seminar paper: immigration & US counties
-│   ├── project-2/               ← personnel cost & profitability analysis (Excel model)
-│   ├── project-3/               ← text analysis of 10-K filings (Python notebook)
-│   ├── project-4/               ← Power BI dashboard Heidelberg Materials
-│   └── dcf-heidelberg-materials/ ← DCF company valuation (Excel model)
+│   ├── Italian-immigration-analysis/          ← seminar paper: immigration & US counties
+│   ├── Cost-analysis-Kuwait/                  ← personnel cost & profitability analysis (Excel model)
+│   ├── Sales-Forecast-using-phyton/           ← sales forecast Levi Strauss (Python notebook)
+│   ├── dcf-heidelberg-materials/              ← DCF company valuation (Excel model)
+│   └── PowerBI-dashboard-Heidelberg-Materials/ ← Power BI dashboard Heidelberg Materials
 └── interview-prep/
     ├── README.md                ← process & checklist
     ├── self-introduction.md     ← "Tell me about yourself"

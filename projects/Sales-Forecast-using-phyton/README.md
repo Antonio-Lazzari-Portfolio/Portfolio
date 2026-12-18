@@ -1,40 +1,35 @@
-# Data-Driven Denim: Text Analysis of 10-K Filings
+# Sales Forecast with Python: Levi Strauss & Co.
 
-> Group project (Assignment 2, Group 4) at the University of Tübingen: text analysis of the MD&A and risk factors in ten years of 10-K filings (FY2016-2025) of Levi Strauss, Columbia Sportswear and Oxford Industries, combined with XBRL financials and compared with Zalando SE's 2025 annual report. Concludes with a memo to the CFO of Levi Strauss from a controlling perspective.
-**Notebook:** [`Assignment_2_Group4_final.ipynb`](Assignment_2_Group4_final.ipynb)
+> Group project (Group 4) for the colloquium in Managerial Accounting & Cost Analysis (MACA) at the University of Tübingen, based on the Harvard Business School case on Levi Strauss & Co. and its AI-based sales forecast with Wipro. We build a simple regression forecast of monthly gross sales in Python, test it out of sample, forecast 2022 and give recommendations to the CFO.
+
+**Notebook:** [`Group 4_MACA_Colloquium_Jupyter Notebook_V5.ipynb`](Group%204_MACA_Colloquium_Jupyter%20Notebook_V5.ipynb)
 
 ## Goal
-What do competitors' annual reports reveal about sentiment, uncertainty, strategic positioning and risks, and how can the controlling function use this in planning and budgeting?
+Can internal unit projections predict Levi Strauss's monthly gross sales (US and Canada), and how far should the CFO trust an algorithmic forecast compared with the manual bottom-up forecast?
 
 ## Approach
-1. **Collect:** CIKs and SIC codes via the SEC API; automated download of the last ten 10-K filings per firm from EDGAR (with caching and rate limiting under the SEC fair-access policy)
-2. **Extract:** MD&A (Item 7) and Risk Factors (Item 1A) from the HTML, 60 sections with plausibility checks
-3. **Measure:** tone and uncertainty share with the Loughran-McDonald dictionary (incl. negation window); the course benchmark is reproduced exactly (Levi FY2025: 13,161 words, tone −0.737)
-4. **Interpret:** comparison of the firms, revenue growth from the XBRL API (adjusted for ASC 606 concept switches and restatements), top negative words
-5. **International comparison:** Zalando annual report (PDF, PyMuPDF), mapping of the German management report to the 10-K sections and a critical check of whether the US dictionaries fit a German report
-6. **Controller's perspective:** positioning (cost leadership vs. differentiation) checked against gross margin, SG&A ratio and inventory; early-warning signals in the risk factors (tariffs, pandemic, supply chain, geopolitics, AI); tone of forward-looking statements vs. next-year growth
+1. **Case analysis:** why the CFO partnered with Wipro instead of improving the manual forecast; main implementation challenges (data quality, employee trust, black-box model) and one measure for each
+2. **Data preparation:** monthly unit projections and realized gross sales 2014–2021 plus projections for 2022 (pandas); annual totals show the COVID-19 drop in 2020 (about −25%)
+3. **Regression model:** OLS of monthly gross sales on projected units (`np.polyfit`), forecast per month, own MAPE function and R²
+4. **Out-of-sample test:** model trained on 2014–2017 and tested on 2018–2021, with MAPE and signed error per year
+5. **Forecast 2022:** projections checked against the case exhibit, annual forecast and a plausibility check against reported revenue growth
+6. **Recommendations:** how to use the AI forecast, how to react to a possible slowdown (inventory, prices, marketing) and what to tell investors about guidance
 
 ## Key findings
-- Levi Strauss has the most negative tone in both sections, but this is mainly impairment and restructuring language rather than weaker business
-- The tone of forward-looking statements has no predictive power for next-year revenue growth
-- The risk factors work as an early-warning system: tariffs, the pandemic, supply-chain problems and geopolitics appear there, partly before the effects show up in the figures
-- Zalando is the only firm with a positive tone, partly due to a different reporting regime (risk *and opportunity* report); the US dictionaries fit only to a limited extent
-- Final output: sketch of a quarterly competitor report for the budgeting process
+- Projected units explain about **96%** of the variation in monthly gross sales (R² = 0.963) with an average error of **4.1%** (MAPE)
+- The slope of **USD 23.56 per unit** is the realized revenue per projected unit, far below list prices because of discounts, the wholesale channel and the product mix
+- Out of sample the error stays at 3.6–5.3% (peak in 2020), but the model **over-forecasts in every test year** by about 2–3%
+- Forecast 2022: about **USD 2.35bn** gross sales (+10% vs. 2021), adjusted down to about USD 2.30bn (+7%) for the known bias
+- Recommendation: take the algorithm seriously as one of two inputs, react to a slowdown first through faster inventory processes rather than broad price cuts, and do not raise guidance on a Q1 boosted by the ERP launch
 
 ## Technologies
 - Python 3, Jupyter Notebook
-- pandas, requests, lxml, regex, matplotlib, PyMuPDF, pysentiment2
-- SEC EDGAR, XBRL Company Facts API, Loughran-McDonald dictionary
+- pandas, NumPy (OLS regression with `polyfit`)
+- Forecast metrics: MAPE, R², signed percentage error, train/test split
 
-## Getting started
-```bash
-git clone https://github.com/lazzariantonio50-lang/Portfolio.git
-cd Portfolio/projects/project-3
-pip install pandas requests lxml pysentiment2 pymupdf matplotlib jupyter
-jupyter notebook Assignment_2_Group4_final.ipynb   # Kernel → Restart & Run All
-```
+> The case data (HBS supplementary Excel files 9-224-736 and 9-224-738) is not included in this repository; the notebook shows the saved outputs.
 
 ## What I learned
-- Collecting, cleaning and quantifying unstructured data (reports) automatically
-- Questioning text metrics critically: what does the dictionary really measure, and where does it mislead?
-- Combining text and financial metrics and deriving concrete recommendations for controlling
+- Building and checking a forecast model step by step instead of trusting a single fit
+- Why out-of-sample testing matters: a model that fits the past well can still be biased when conditions change
+- Translating model results into concrete recommendations for finance, operations and investor communication

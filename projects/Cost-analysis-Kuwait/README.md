@@ -32,8 +32,8 @@ Most positions are profitable. A few positions (e.g. Operation Supervisor Sulphu
 
 ## Opening the model
 ```bash
-git clone https://github.com/lazzariantonio50-lang/Portfolio.git
-cd Portfolio/projects/project-2
+git clone https://github.com/Antonio-Lazzari-Portfolio/Portfolio.git
+cd Portfolio/projects/Cost-analysis-Kuwait
 # open Cost_Analysis.xlsx in Excel or LibreOffice Calc
 ```
 
