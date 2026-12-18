@@ -3,6 +3,9 @@
 > Interactive financial report on Heidelberg Materials AG based on the 2021-2025 annual reports: P&L, balance sheet, inventories, investments and scenarios, built as a Power BI project (PBIP) with its own data model and around 100 DAX measures. Complements the [DCF valuation](../dcf-heidelberg-materials/).
 **Project:** [`PowerBI_HeidelbergMaterials_FY2025_EN.zip`](PowerBI_HeidelbergMaterials_FY2025_EN.zip)
 
+![Overview page of the dashboard (FY2025)](dashboard_overview_EN.png)
+*Overview page: KPI cards, five-year trends and group areas for FY2025*
+
 ## Goal
 To present Heidelberg Materials' development over five years the way a management controlling report would: key figures at a glance, variances to the prior year explained, and the impact of price, volume and cost changes on earnings simulated.
 
@@ -19,12 +22,14 @@ Five report pages:
 - Data model with a fact table, line items, group areas and year tables
 - DAX (prior-year values, variances, KPIs, what-if parameters, bridge steps)
 - Custom colour theme (theme JSON)
-- Data source: Heidelberg Materials AG annual reports 2021-2025 (prepared as CSV)
+- Data source: Heidelberg Materials AG annual reports 2021-2025 (prepared as CSV and embedded in the model)
 
 ## Opening the project
 1. Download and unzip `PowerBI_HeidelbergMaterials_FY2025_EN.zip`
 2. Open `HeidelbergMaterials_FY2025_EN.pbip` in Power BI Desktop
-3. In Power Query, set the `DataFolder` parameter to the unzipped `Data/` folder and refresh
+3. Click **Refresh** (or "Refresh now" in the yellow bar). The data is stored in the model itself, so no file path has to be changed
+
+The `Data/` folder contains the same figures as CSV files for reference.
 
 ## What I learned
 - Building a clean data model for financial data (line items, segments, years)
