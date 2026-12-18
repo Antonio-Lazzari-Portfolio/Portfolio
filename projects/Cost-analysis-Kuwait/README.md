@@ -41,4 +41,3 @@ cd Portfolio/projects/project-2
 - Systematically capturing all hidden cost components of a position (accruals, allowances, ancillary costs)
 - Building a model so that assumptions can be changed in one place
 - Presenting profitability per position clearly for project management
-
