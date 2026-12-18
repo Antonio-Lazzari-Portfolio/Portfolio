@@ -69,7 +69,7 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
 - **Phone:** +49 15511916677
-- 🇩🇪 German version: [Bewebungen](https://github.com/lazzariantonio50-lang/Bewebungen)
+- 🇩🇪 German version: [Bewerbungen](https://github.com/lazzariantonio50-lang/Bewerbungen)
 
 ---
 
