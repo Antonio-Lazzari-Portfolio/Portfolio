@@ -12,6 +12,10 @@ As a Project Cost Controller on an international refinery project in Kuwait, I p
 Having lived and worked in Italy, Sweden, Kuwait and Germany, I am used to working in international teams.
 I am currently looking for a position in **finance, controlling or finance consulting**.
 
+## CV
+
+Download my current CV: [PDF](cv-english/CV_Antonio_Lazzari_EN.pdf)
+
 ## Work experience
 
 | Period | Position | Company |
@@ -43,7 +47,7 @@ I am currently looking for a position in **finance, controlling or finance consu
 | Languages (spoken) | Italian (native), English (fluent, IELTS Academic 8.0), German (C1) |
 | Soft skills | Team-oriented, open to change, value constructive feedback |
 
-## 📂 Projects
+## Projects
 
 | Project | Summary | Technologies |
 |---|---|---|
@@ -53,7 +57,7 @@ I am currently looking for a position in **finance, controlling or finance consu
 | [DCF Valuation of Heidelberg Materials AG](projects/dcf-heidelberg-materials/) | Company valuation using DCF (WACC & APV) incl. financial due diligence, forecast and peer-group beta | Excel, CAPM, Svensson yield curve, WACC, APV |
 | [Power BI Dashboard Heidelberg Materials](projects/project-4/) | Interactive financial report FY2021-2025 with P&L bridge, balance sheet, investments and sensitivity analysis | Power BI, DAX, data modelling |
 
-➡️ All details in the [`projects/`](projects/) folder
+ All details in the [`projects/`](projects/) folder
 
 ## Interview preparation
 
@@ -65,14 +69,15 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
 - **Phone:** +49 15511916677
-- 🇩🇪 German version: [Bewebungen](https://github.com/lazzariantonio50-lang/Bewebungen)
+- 🇩🇪 German version: [Bewerbungen](https://github.com/lazzariantonio50-lang/Bewerbungen)
 
 ---
 
-## 📁 Repository structure
+## Repository structure
 
 ```
 ├── README.md                    ← this page (profile & overview)
+├── cv-english/                  ← current CV in English (PDF)
 ├── projects/
 │   ├── README.md                ← overview of all projects
 │   ├── _template/README.md      ← template for new projects
