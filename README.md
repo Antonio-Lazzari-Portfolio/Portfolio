@@ -57,12 +57,8 @@ I am currently looking for a position in **finance, controlling or finance consu
 
 
 ## Contact
-
-- **Email:** [lazzariantonio50@gmail.com](mailto:lazzariantonio50@gmail.com)
 - **LinkedIn:** [linkedin.com/in/al2002](https://www.linkedin.com/in/al2002)
 - **GitHub:** [github.com/lazzariantonio50-lang](https://github.com/lazzariantonio50-lang)
-- **Phone:** +49 15511916677
-- 🇩🇪 German version: [Bewerbungen](https://github.com/lazzariantonio50-lang/Bewerbungen)
 
 ---
 
