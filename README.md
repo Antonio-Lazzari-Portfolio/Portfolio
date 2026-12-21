@@ -55,9 +55,6 @@ I am currently looking for a position in **finance, controlling or finance consu
 
  All details in the [`projects/`](projects/) folder
 
-## Interview preparation
-
-My structured preparation for job interviews: [`interview-prep/`](interview-prep/)
 
 ## Contact
 
@@ -80,9 +77,4 @@ My structured preparation for job interviews: [`interview-prep/`](interview-prep
 │   ├── Sales-Forecast-using-phyton/           ← sales forecast Levi Strauss (Python notebook)
 │   ├── dcf-heidelberg-materials/              ← DCF company valuation (Excel model)
 │   └── PowerBI-dashboard-Heidelberg-Materials/ ← Power BI dashboard Heidelberg Materials
-└── interview-prep/
-    ├── README.md                ← process & checklist
-    ├── self-introduction.md     ← "Tell me about yourself"
-    ├── common-questions.md      ← questions + answers (STAR method)
-    └── questions-for-employer.md ← my own questions
 ```
